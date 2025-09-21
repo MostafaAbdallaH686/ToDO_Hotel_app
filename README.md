@@ -15,7 +15,7 @@ A Flutter-based smart hotel booking application.
 ---
 
 ## 🎥 Demo Video
-[![Watch the video](https://img.youtube.com/vi/OxLsfp3qHGI/0.jpg)](https://youtu.be/OxLsfp3qHGI)
+[![Watch the video](https://img.youtube.com/vi/OxLsfp3qHGI/0.jpg)](https://drive.google.com/file/d/1-nkdsXK1EAMKyKMHLXj2UThxiK9k6lyt/view?usp=drive_link)
 
 ---
 
